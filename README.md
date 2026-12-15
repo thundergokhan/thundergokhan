@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=blur&color=0:070b12,25:16090c,55:5f0b12,80:c81924,100:ff3b30&height=230&section=header&text=G%C3%B6khan%20Y%C4%B1ld%C4%B1r%C4%B1m&fontSize=48&fontColor=ffffff&fontFamily=JetBrains%20Mono&animation=fadeIn&fontAlignY=38&desc=SYSTEM%20EXPERT%20%2F%20MIDDLEWARE%20%2F%20AUTOMATION&descAlignY=59&descSize=16&descColor=ffb3b3&stroke=ff2d2d&strokeWidth=1" alt="Gökhan Yıldırım — System Expert" />
+<img src="./assets/profile-banner.svg" alt="Gökhan Yıldırım — System Expert" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/g%C3%B6khan-y%C4%B1ld%C4%B1r%C4%B1m-19g3499/)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@thundergokhan)
