@@ -21,9 +21,9 @@
 
 ## `> identity`
 
-I operate and improve enterprise application environments where **availability, automation, and observability** are critical. My work sits at the intersection of infrastructure, middleware, and application delivery.
+I operate and improve enterprise middleware environments where **availability, automation, and observability** are critical. My work sits at the intersection of infrastructure, application delivery, and operational engineering.
 
-I turn complex operational processes into reliable workflows, improve incident response, and help teams run stable systems with less manual effort.
+I design reusable automation, standardize middleware operations, improve incident response, and turn complex processes into reliable workflows.
 
 ## `> capabilities`
 
@@ -31,29 +31,29 @@ I turn complex operational processes into reliable workflows, improve incident r
 <tr>
 <td width="33%" valign="top">
 
-### Infrastructure
+### Middleware & Infrastructure
 
 Linux · Windows Server<br>
 Active Directory · Azure<br>
-Middleware operations
+Enterprise middleware operations
 
 </td>
 <td width="33%" valign="top">
 
-### Automation
+### Automation & Engineering
 
 Ansible · Python<br>
 PowerShell · BSA · BAO<br>
-Operational workflows
+Reusable operational workflows
 
 </td>
 <td width="34%" valign="top">
 
-### Observability
+### Monitoring & Operations
 
 Dynatrace · Instana · SCOM<br>
-JIRA · 4me<br>
-SQL · Power BI
+JIRA · 4me · SQL<br>
+Power BI reporting
 
 </td>
 </tr>
@@ -72,10 +72,10 @@ SQL · Power BI
 
 ## `> engineering-focus`
 
-- **Reliability** — strengthen availability and incident response
-- **Automation** — eliminate repetitive operational work
-- **Standardization** — create predictable middleware operations
-- **Visibility** — transform telemetry into actionable reporting
+- **Middleware reliability** — strengthen availability and incident response
+- **Automation** — eliminate repetitive operational work with Ansible
+- **Standardization** — create predictable Linux and Windows operations
+- **Observability** — transform telemetry into actionable reporting
 
 ## `> github-intelligence`
 
@@ -94,10 +94,10 @@ SQL · Power BI
 
 <div align="center">
 
+[![Middleware Ops Automation](https://github-readme-stats.vercel.app/api/pin/?username=thundergokhan&repo=middleware-ops-automation&theme=github_dark&hide_border=true&title_color=ff2d2d&icon_color=ff2d2d)](https://github.com/thundergokhan/middleware-ops-automation)
+[![Middleware Monitor](https://github-readme-stats.vercel.app/api/pin/?username=thundergokhan&repo=middleware-monitor&theme=github_dark&hide_border=true&title_color=ff2d2d&icon_color=ff2d2d)](https://github.com/thundergokhan/middleware-monitor)
 [![Uptime Monitor](https://github-readme-stats.vercel.app/api/pin/?username=thundergokhan&repo=Uptime-Monitor&theme=github_dark&hide_border=true&title_color=ff2d2d&icon_color=ff2d2d)](https://github.com/thundergokhan/Uptime-Monitor)
 [![Teams Notify](https://github-readme-stats.vercel.app/api/pin/?username=thundergokhan&repo=teams-notify&theme=github_dark&hide_border=true&title_color=ff2d2d&icon_color=ff2d2d)](https://github.com/thundergokhan/teams-notify)
-[![Log File Analyzer](https://github-readme-stats.vercel.app/api/pin/?username=thundergokhan&repo=Log-File-Analyzer&theme=github_dark&hide_border=true&title_color=ff2d2d&icon_color=ff2d2d)](https://github.com/thundergokhan/Log-File-Analyzer)
-[![Password Generator](https://github-readme-stats.vercel.app/api/pin/?username=thundergokhan&repo=-Password-Generator&theme=github_dark&hide_border=true&title_color=ff2d2d&icon_color=ff2d2d)](https://github.com/thundergokhan/-Password-Generator)
 
 </div>
 
